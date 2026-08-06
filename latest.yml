@@ -1,8 +1,8 @@
-version: 1.1.5
+version: 1.1.6
 files:
-  - url: https://gitlab.fadutec.dev/api/v4/projects/380/packages/generic/nand-fa-tool/1.1.5/nand-fa-tool-1.1.5-setup-x64.exe
-    sha512: WkHOyz43mqYhCf4Y1CHNeoP1CO3K+Vv67Sm10b+fgItnUM1N22+tlW5LTBjRw8uZw2p10HgkllfxCd0clJEPUw==
-    size: 82708029
-path: https://gitlab.fadutec.dev/api/v4/projects/380/packages/generic/nand-fa-tool/1.1.5/nand-fa-tool-1.1.5-setup-x64.exe
-sha512: WkHOyz43mqYhCf4Y1CHNeoP1CO3K+Vv67Sm10b+fgItnUM1N22+tlW5LTBjRw8uZw2p10HgkllfxCd0clJEPUw==
-releaseDate: '2026-08-06T03:57:47.389Z'
+  - url: https://gitlab.fadutec.dev/api/v4/projects/380/packages/generic/nand-fa-tool/1.1.6/nand-fa-tool-1.1.6-setup-x64.exe
+    sha512: NWH9dn2BdJMh6e6iGRXssSBqQj+3VBEcuk6OpnADFYNPFdi6bpoQh62jZ+HSwxfrBo2pwe/6CgN81SkIz8YzJg==
+    size: 82708509
+path: https://gitlab.fadutec.dev/api/v4/projects/380/packages/generic/nand-fa-tool/1.1.6/nand-fa-tool-1.1.6-setup-x64.exe
+sha512: NWH9dn2BdJMh6e6iGRXssSBqQj+3VBEcuk6OpnADFYNPFdi6bpoQh62jZ+HSwxfrBo2pwe/6CgN81SkIz8YzJg==
+releaseDate: '2026-08-06T08:12:28.226Z'
